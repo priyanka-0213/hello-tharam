@@ -24,7 +24,7 @@ for number, goal in enumerate(GOALS, start=1):
 lines += [
     "",
     f"Today: {today.strftime('%d %B %Y')}",
-    f"Days until 5 December 2026: {days_left}",
+    f"Days until 5th December 2026: {days_left}",
 ]
 
 width = max(len(line) for line in lines) + 2
